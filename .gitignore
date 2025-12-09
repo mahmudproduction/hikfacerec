@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Логи
+*.log
+vface.log
+win11shell_*.log
+
+# База данных и изображения (не загружаем на GitHub)
+funci/img/*
+funci/json/faces.json
+
+# Но сохраняем структуру папок
+!funci/img/.gitkeep
+!funci/json/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Временные файлы
+*.tmp
+*.bak
+*.backup
+
+# Конфигурация камер (может содержать пароли - опционально)
+# Раскомментируйте следующую строку, если не хотите загружать конфиг камер
+funci/cam/cameras.json
+
+# Старые файлы (папка вудд)
+вудд/
+
+# Другие файлы
+answ.tex
+custom.conf
+
